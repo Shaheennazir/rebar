@@ -1,10 +1,16 @@
-# Rebar v2
+# Rebar v0.3.0
 
 [![Rebar installs on skills.sh](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fwww.skills.sh%2Fshaheennazir%2Frebar&query=%2F%2Fspan%5Bcontains%28.%2C%27total%20installs%27%29%5D%2Ftext%28%29%5B1%5D&label=skills.sh%20installs&color=black)](https://skills.sh/shaheennazir/rebar)
 
 Rebar is a [single-file UI design skill](SKILL.md) for coding agents. It draws art direction from posters, paintings, books, packaging, signs and physical objects. **Websites and other interfaces are never creative references.**
 
 The agent can search online for a work, study it, and look for its maker’s explanation. It separates documented intent from its own interpretation. It can also inspect your product, use your components and consult technical documentation.
+
+## From a moodboard to a whole page
+
+For new pages, Rebar asks the agent to render a moodboard before implementation. It pairs reference studies with samples of the actual interface. You can see how the palette is distributed, what the surfaces feel like, where the light comes from, and how the same edge treatment works on a photograph, button and selected state.
+
+The agent compares two full-page compositions. Before polishing the opening, it applies the direction to the header, open menu, a section in the middle and the footer. A final check hides the hero and logo to see whether the rest of the page still belongs to the same product.
 
 ## A design decision in practice
 
@@ -30,9 +36,9 @@ Check your installation with `npx skills list` or `npx skills list --global`.
 
 ## Example prompts
 
-**Explore a direction**
+**Direct a whole page**
 
-> Use Rebar to design a mobile programme for an independent cinema. People need to compare screening times fast. Study a film poster and a printed timetable. Show me two compositions using the same screenings and explain which one reads better.
+> Use Rebar to design a landing page for a print workshop. Visitors should learn how two inks can produce a third colour, pick a class and find the studio. Show me the moodboard, the open menu, and the complete mobile and desktop designs.
 
 **Redesign an existing flow**
 
@@ -44,7 +50,7 @@ Check your installation with `npx skills list` or `npx skills list --global`.
 
 ## What to expect
 
-For an open brief, Rebar asks the agent to render competing compositions using real content. When typography is open, it also compares three type families on the actual copy.
+When typography is open, Rebar asks the agent to compare three type families using the actual headline, navigation and most difficult text.
 
 | Layer | Question |
 | --- | --- |
@@ -52,7 +58,7 @@ For an open brief, Rebar asks the agent to render competing compositions using r
 | **Flesh** | Can people tell what a control will do and recover if something goes wrong? |
 | **Skin** | How do type, colour, spacing and imagery direct attention at the size people see them? |
 
-Once the interface works, the agent challenges its most generic remaining decision. It renders an alternative, compares both, and keeps the stronger result. The handoff names the source works, explains a tradeoff and flags anything the agent couldn’t verify.
+The agent renders alternatives for the weakest section beyond the opening and the most generic shared component. It checks their effect on the whole page, explains one tradeoff and flags anything it couldn’t verify.
 
 Research and visual comparisons depend on the agent’s tools. If access is limited, Rebar keeps the same restriction on creative references and asks the agent to disclose the gap.
 
