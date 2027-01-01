@@ -3,35 +3,36 @@ name: rebar
 description: Design, build, redesign, or critique web and mobile UI. Use for art direction, layout, component selection, visual consistency, and interfaces that feel generic or hard to use.
 ---
 
-# Rebar
+# Rebar v2
 
-## Find the decision
+## Start with a decision
 
-Inspect the actual content, brand, existing screens, and available components. Identify who is here, what they need to notice first, what they should do next, and what could go wrong. Use that as the test for every choice. Keep focused fixes local. For critique alone, report findings without editing.
+Read the real content, brand, assets, existing code and user state. Name what someone must notice, feel and do next. Find one fact specific to this product that changes the composition or behaviour. Keep focused fixes local. For critique, rank visible problems by consequence and propose specific fixes without editing.
 
-## Look outside the default
+## Study intent outside the interface
 
-For new directions, search the web for a strong example solving the same problem and another from a different field with a similar constraint. Inspect the actual designs. Extract a specific technique from each, why it works, and where it would fail here.
+Never use websites, apps, UI galleries, templates or component demos as creative references. Inspect the target UI for constraints and defects only. Search online for original works. Ignore the site that displays them.
 
-Reuse project assets and primitives first. Search online for resources that fill gaps. Compare working demos and original documentation for fit, accessibility, compatibility, and reuse rights. Borrow principles freely. Use code and assets only with permission.
+For new directions, search by the visual problem. Visually inspect a poster and a contrasting work from art, print, packaging, wayfinding, architecture, textiles or another non-interface medium. Seek the creator’s account or curatorial evidence. Distinguish documented intent from your interpretation. Never invent motives.
 
-## Choose a direction
+For each work, identify the constraint, the exact visual decision, its effect and what would be lost if reversed. Translate the effect into a UI decision. If a timetable aligns departures for comparison, align the values users compare. Leave the station lettering behind.
 
-When the brief is open, sketch two genuinely different structures internally. Change what leads, how information is grouped, or how the user acts. Choose the stronger one against the task. Carry one compact brief through the work.
+Reuse project components first. Search libraries for suitable type, assets and missing functionality. Check licences, compatibility and accessibility. Keep technical research separate from art direction.
 
-- **Bones** — Set reading order, grouping, and what stays visible as space shrinks.
-- **Flesh** — Use real content and familiar controls. Map the main action through completion and recovery. Defer secondary choices until they matter.
-- **Skin** — Derive type, spacing, colour, and imagery from the intended character. Choose where to be distinctive and where familiarity matters.
+## Make alternatives visible
 
-Build the most demanding screen or state first. Express recurring decisions through shared components and tokens. Give the same meaning the same treatment across screens. Let different priorities look different.
+For open design work, render two small studies with identical real content before building out. Change what leads, what groups together or how someone acts. Fix clipping before judging either. Compare them side by side at the intended size. Reject the weaker direction for a visible reason.
 
-## Try to prove it wrong
+- **Bones** — Read the page in silhouette. Give each section a distinct job. Merge repeated introductions. Let previous choices reshape later sections.
+- **Flesh** — Prefer familiar controls. Make the consequence of each action clear before interaction. Carry a real choice through completion and recovery.
+- **Skin** — When type is open, audition three credible families from font libraries on the actual headline and hardest text at comparable optical size. Verify the chosen face loads. Compare wraps, weight, spacing, individual letter pairs and numerals. Fix an awkward pair locally before tightening a whole heading. Test colour against real imagery and states.
 
-For implementations, inspect rendered screenshots at relevant narrow and wide sizes. Compare screens side by side. Walk the main flow with keyboard or touch and stress it with long content, missing data, or failure.
+Start without eyebrow labels, decorative numbering, italic punchlines, pills or card grids. Restore a device only when a comparison shows what it contributes. Give colour a job beyond decoration. Keep recurring decisions consistent. Break a visual rule locally when the result demonstrably improves.
 
-- **First glance** — What actually draws the eye? Does it deserve to? Compare the weakest area with the best reference.
-- **Swap** — Replace the logo and nouns. If an unrelated product fits equally well, revisit what the content, workflow, or brand could uniquely contribute. Keep conventions that help people act.
-- **Subtract** — Hide the most questionable element. If meaning, accessibility, usability, and character survive, remove it.
-- **Consistency** — Find where the same action behaves differently, emphasis drifts, or spacing implies the wrong relationship.
+## Challenge the result
 
-Rank flaws by harm to the task or identity. For each major flaw, pinpoint the evidence and consequence. Fix the responsible layer first. Re-render and compare until major flaws are resolved or a concrete constraint remains. Report significant fixes and anything unverified. If browsing, rendering, or interaction is unavailable, state the gap and use the evidence you have.
+Inspect the full composition, the weakest section and a detail at reading size. Remove a grouping or accent and see what meaning disappears. Compare against the original works for the intended effect. Cover the logo. What still belongs to this product?
+
+Challenge the strongest remaining generic choice even after defects are gone. Render a bolder alternative, name what it gains and sacrifices, and keep the stronger result. Check narrow and wide layouts, long content, contrast, focus and the main interaction by keyboard or touch. Fix regressions and recheck.
+
+Briefly link each work to a decision it changed. Cite sources. Name a rejected alternative and the visible reason it lost. State what remains unverified. If research or rendering is unavailable, disclose the gap and use available non-web materials. Never substitute UI references or claim unperformed checks.

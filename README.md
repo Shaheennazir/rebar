@@ -1,10 +1,16 @@
-# Rebar
+# Rebar v2
 
 [![Rebar installs on skills.sh](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fwww.skills.sh%2Fshaheennazir%2Frebar&query=%2F%2Fspan%5Bcontains%28.%2C%27total%20installs%27%29%5D%2Ftext%28%29%5B1%5D&label=skills.sh%20installs&color=black)](https://skills.sh/shaheennazir/rebar)
 
-Rebar is a UI design skill for coding agents. It helps your agent decide what belongs on screen, build with the components you already have, and critique the rendered result.
+Rebar is a [single-file UI design skill](SKILL.md) for coding agents. It draws art direction from posters, paintings, books, packaging, signs and physical objects. **Websites and other interfaces are never creative references.**
 
-The entire workflow fits in [one Markdown file](SKILL.md). You can use it for a new interface, a focused redesign, or a review with no code changes.
+The agent can search online for a work, study it, and look for its maker’s explanation. It separates documented intent from its own interpretation. It can also inspect your product, use your components and consult technical documentation.
+
+## A design decision in practice
+
+Imagine a printed paint fan. Each leaf keeps the shade name and mixing code on the colour itself, so they travel together when you pull one out.
+
+On a phone, that same relationship can turn a saved shade into a card to show at the counter. The customer’s colour, code and finish stay together. The next section helps them get the paint mixed. Someone who hasn’t chosen a colour yet still gets the selection guide.
 
 ## Install
 
@@ -24,40 +30,31 @@ Check your installation with `npx skills list` or `npx skills list --global`.
 
 ## Example prompts
 
-Name Rebar in your request. Include the screen or route, the user’s goal, and anything the agent should preserve.
-
 **Explore a direction**
 
-> Use Rebar to design a mobile homepage for a neighbourhood paint shop. Customers arrive with a photo of a wall and want to leave with three shades to sample. Find references for comparing colours and propose a layout. Stop before writing code.
+> Use Rebar to design a mobile programme for an independent cinema. People need to compare screening times fast. Study a film poster and a printed timetable. Show me two compositions using the same screenings and explain which one reads better.
 
 **Redesign an existing flow**
 
-> Use Rebar to improve our receiving screen. Clerks need to spot missing packages before confirming a delivery. Reuse our components, keep the API unchanged, and test two cases on mobile and desktop. In the first, all packages arrive. In the second, two are missing.
+> Use Rebar to improve our receiving screen. Clerks need to spot missing packages before confirming a delivery. Keep the API and components. Test a complete shipment and one with two packages missing, on mobile and desktop.
 
 **Critique without editing**
 
-> Use Rebar to audit the attached checkout screenshots. Rank the three biggest obstacles to completing a purchase. For each one, point to the evidence, explain the impact, and suggest the smallest effective change. Leave the files untouched.
+> Use Rebar to audit these checkout screenshots. Rank the three biggest obstacles to completing a purchase. Point to the evidence, explain the consequence, and suggest the smallest effective change. Leave the files untouched.
 
-## How Rebar works
+## What to expect
 
-For an open brief, Rebar looks for a product solving the same problem and a reference from another field with a similar constraint. It compares two ways to organise the content, then carries the chosen direction through three layers.
+For an open brief, Rebar asks the agent to render competing compositions using real content. When typography is open, it also compares three type families on the actual copy.
 
-| Layer | Design decision |
+| Layer | Question |
 | --- | --- |
-| **Bones** | What leads, what belongs together, and what stays visible on a small screen? |
-| **Flesh** | Which content and controls help people finish the task or recover from a mistake? |
-| **Skin** | How should type, spacing, colour, and imagery express the brand and guide attention? |
+| **Bones** | What leads, what belongs together, and how does the next screen respond to a choice? |
+| **Flesh** | Can people tell what a control will do and recover if something goes wrong? |
+| **Skin** | How do type, colour, spacing and imagery direct attention at the size people see them? |
 
-After building the interface, the agent checks narrow and wide layouts, tests the main flow, and looks for four kinds of problems.
+Once the interface works, the agent challenges its most generic remaining decision. It renders an alternative, compares both, and keeps the stronger result. The handoff names the source works, explains a tradeoff and flags anything the agent couldn’t verify.
 
-- **Focus** — Does the most prominent element deserve attention first?
-- **Identity** — Could an unrelated product use this page after a logo swap?
-- **Clutter** — What can disappear without losing meaning or usability?
-- **Consistency** — Does the same action work the same way across screens?
-
-The agent fixes the most consequential issues, renders the interface again, and compares the result.
-
-Web research and visual checks depend on the tools available to your agent. Rebar asks it to report anything it couldn’t verify.
+Research and visual comparisons depend on the agent’s tools. If access is limited, Rebar keeps the same restriction on creative references and asks the agent to disclose the gap.
 
 ## License
 
